@@ -1,0 +1,136 @@
+{
+  "baseline_prompt": "p1",
+  "candidate_prompt": "p2",
+  "case_ids": [
+    "find-title",
+    "reserve-book",
+    "renew-loan",
+    "list-holds",
+    "library-hours",
+    "return-book"
+  ],
+  "baseline": [
+    {
+      "case_id": "find-title",
+      "prompt": "p1",
+      "passed": false,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "reserve-book",
+      "prompt": "p1",
+      "passed": true,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "renew-loan",
+      "prompt": "p1",
+      "passed": false,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "list-holds",
+      "prompt": "p1",
+      "passed": false,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "library-hours",
+      "prompt": "p1",
+      "passed": true,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "return-book",
+      "prompt": "p1",
+      "passed": false,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    }
+  ],
+  "candidate": [
+    {
+      "case_id": "find-title",
+      "prompt": "p2",
+      "passed": true,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "reserve-book",
+      "prompt": "p2",
+      "passed": false,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "renew-loan",
+      "prompt": "p2",
+      "passed": true,
+      "model": "m2",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "list-holds",
+      "prompt": "p2",
+      "passed": true,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r2",
+      "environment": "e1"
+    },
+    {
+      "case_id": "library-hours",
+      "prompt": "p2",
+      "passed": true,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    },
+    {
+      "case_id": "return-book",
+      "prompt": "p2",
+      "passed": null,
+      "model": "m1",
+      "tool_contract": "t1",
+      "case_revision": "c1",
+      "rubric": "r1",
+      "environment": "e1"
+    }
+  ]
+}
